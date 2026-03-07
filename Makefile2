@@ -1,0 +1,22 @@
+CC = gcc
+CFLAGS = -Wall -Wextra -std=c11
+
+<<<<<<< HEAD
+salesReportLab: salesReportLab.c
+	$(CC) $(CFLAGS) salesReportLab.c -o salesReportLab
+
+run: salesReportLab
+	./salesReportLab
+
+clean:
+	rm -f salesReportLab
+=======
+matrixLab: matrixLab.c
+	$(CC) $(CFLAGS) matrixLab.c -o matrixLab
+
+run: matrixLab
+	./matrixLab
+
+clean:
+	rm -f matrixLab
+>>>>>>> 32f39c8 (Added the matrixLab file with its corresponding Makefile)
