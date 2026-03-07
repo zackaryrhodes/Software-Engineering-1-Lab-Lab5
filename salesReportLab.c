@@ -34,7 +34,7 @@ float avgSale(float array[12]){
 }
 
 float sixMonthAvg(float array[12], int start, int stop){
-    float avg;
+    float avg = 0;
     for(int i = start; i <= stop; i++){
         avg += array[i];
     }
@@ -48,12 +48,6 @@ int main(){
     float min;
     float avg;
 
-    float janToJul;
-    float febToAug;
-    float marToSep;
-    float aprToOct;
-    float mayToNov;
-    float junToDec;
 
     float salesNum[12] = {23458.01, 40112.00, 56011.85, 37820.88, 37904.67, 
         60200.22, 72400.31, 56210.89, 67230.84, 68233.12, 80950.34,95225.22};
